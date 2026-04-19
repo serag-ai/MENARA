@@ -38,7 +38,7 @@ Example `menara_config.yaml`:
 
 ```yaml
 models:
-  - model: OpenMeditron/Meditron3-Gemma2-2B
+  - model: <medical-model>
     parameters:
       density: 0.6
       weight: 0.4
@@ -51,7 +51,7 @@ models:
       density: 0.6
       weight: 0.6
 merge_method: ties
-base_model: OpenMeditron/Meditron3-Gemma2-2B
+base_model: <gemma2-model>
 parameters:
   normalize: true
 dtype: bfloat16
