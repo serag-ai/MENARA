@@ -78,7 +78,7 @@ user_prompt = (
 )
 
 inputs = tokenizer(f"{system_prompt}\n{user_prompt}", return_tensors="pt")
-outputs = model.generate(**inputs, max_new_tokens=300)
+outputs = model.generate(**inputs)
 print(tokenizer.decode(outputs[0], skip_special_tokens=True))
 ```
 
