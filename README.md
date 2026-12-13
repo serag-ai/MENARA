@@ -102,6 +102,4 @@ print(tokenizer.decode(outputs[0], skip_special_tokens=True))
 
 ## Authors
 
-**AI Innovation Lab, Weill Cornell Medicine — Qatar**
-
 Ahmed Ibrahim · Abdullah Hosseini · Hoda Helmy · Maryam Arabi · Aya AlShareef · Wafa Lakhdhar · Ahmed Serag
